@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "data_kind": "synthetic",
+  "records": [
+    {
+      "id": "sample-1",
+      "date": "2026-01-01",
+      "title": "Synthetic measurement example",
+      "status": "completed",
+      "measurement": {
+        "value": 0,
+        "unit": "demo-unit"
+      },
+      "notes": "Synthetic input for software demonstration.",
+      "skip_reason": ""
+    }
+  ]
+}
